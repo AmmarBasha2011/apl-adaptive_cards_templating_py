@@ -1,20 +1,20 @@
 {
-  "name": "adaptive_cards_templating_py",
-  "package": "adaptive_cards_templating_py",
-  "version": "1.0.0",
-  "title": "مكتبة adaptive_cards_templating_py — مكتبة adaptive_cards_templating_py للغة APL للغة APL",
-  "description": "مكتبة adaptive_cards_templating_py للغة APL. كلمات عربية للغة APL تلف حزمة adaptive_cards_templating_py.",
-  "entry": "adaptive_cards_templating_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "adaptive_cards_templating_py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "adaptive_cards_templating_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-adaptive_cards_templating_py"
+ "name": "adaptive_cards_templating_py",
+ "package": "adaptive_cards_templating_py",
+ "version": "1.0.0",
+ "title": "مكتبة adaptive_cards_templating_py للغة APL",
+ "description": "مكتبة adaptive_cards_templating_py للغة APL. كلمات عربية للغة APL تلف حزمة adaptive_cards_templating_py.",
+ "entry": "adaptive_cards_templating_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "adaptive_cards_templating_py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "adaptive_cards_templating_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-adaptive_cards_templating_py"
 }
