@@ -3,7 +3,7 @@
  "package": "adaptive_cards_templating_py",
  "version": "1.0.0",
  "title": "مكتبة adaptive_cards_templating_py للغة APL",
- "description": "مكتبة adaptive_cards_templating_py للغة APL. كلمات عربية للغة APL تلف حزمة adaptive_cards_templating_py.",
+ "description": "تطبيق قوالب Adaptive Cards بأسماء عربية: تحويل JSON إلى JSON مع الدوال الجاهزة.",
  "entry": "adaptive_cards_templating_py_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
