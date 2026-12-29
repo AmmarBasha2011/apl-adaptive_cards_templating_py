@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة adaptive_cards_templating_py للغة APL
 
 مكتبة adaptive_cards_templating_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adaptive_cards_templating_py`.
